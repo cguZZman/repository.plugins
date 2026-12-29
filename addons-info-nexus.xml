@@ -318,7 +318,7 @@ Entre na conta pelo celular ou computador com um código curto mostrado no Kodi.
 - First version: browse, search and play your pCloud files, US and Europe accounts
 - Requires clouddrive.common 1.5.21</news>
 	</extension>
-</addon><addon id="script.module.clouddrive.common" name="Cloud Drive Common Module" version="1.5.24" provider-name="Carlos Guzman (cguZZman)">
+</addon><addon id="script.module.clouddrive.common" name="Cloud Drive Common Module" version="1.5.25" provider-name="Carlos Guzman (cguZZman)">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0" />
 		<import addon="script.module.dateutil" />
@@ -338,7 +338,10 @@ Entre na conta pelo celular ou computador com um código curto mostrado no Kodi.
 		<assets>
 			<icon>icon.png</icon>
 		</assets>
-		<news>v1.5.24 released Dec 29, 2026:
+		<news>v1.5.25 released Dec 29, 2026:
+- A network folder's password with a slash no longer appears in the Kodi log when Kodi combines several folders (multipath://)
+
+v1.5.24 released Dec 29, 2026:
 - The user name and password of a network folder (smb://user:password@...) no longer appear in the Kodi log or in the export window
 - Kodi closes promptly during an export, and the export continues at the next start
 
@@ -358,10 +361,7 @@ v1.5.19 released Nov 2, 2026:
 - Reading the .nfo files while browsing gives up after a few seconds, so a slow connection doesn't keep a folder from opening
 
 v1.5.18 released Oct 31, 2026:
-- Browsing shows the plot, cast and artwork of the .nfo files and pictures next to each video (requested in plugin.googledrive#301)
-
-v1.5.17 released Oct 31, 2026:
-- When an account's sign-in is no longer valid, the add-ons ask again to sign in, instead of showing an empty folder</news>
+- Browsing shows the plot, cast and artwork of the .nfo files and pictures next to each video (requested in plugin.googledrive#301)</news>
 		<disclaimer lang="en_GB">
 This cloud drive addon uses a third-party authentication mechanism commonly known as OAuth 2.0.
 If you want to know more about OAuth 2.0 you can visit the following pages:
